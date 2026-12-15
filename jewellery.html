@@ -1,0 +1,39 @@
+---
+layout: default
+body_class: page-series
+title: Jewellery
+seo_title: "Jewellery · Jeremy Spierer"
+permalink: /jewellery/
+sitemap: false
+noindex: true
+description: "Jewellery photographed on its own by Jeremy Spierer, photographer and artist in Geneva."
+cover: /assets/img/jewellery/jewellery-01.jpg
+photos:
+  - src: /assets/img/jewellery/jewellery-01.jpg
+  - src: /assets/img/jewellery/jewellery-02.jpg
+  - src: /assets/img/jewellery/jewellery-03.jpg
+  - src: /assets/img/jewellery/jewellery-04.jpg
+  - src: /assets/img/jewellery/jewellery-05.jpg
+  - src: /assets/img/jewellery/jewellery-06.jpg
+  - src: /assets/img/jewellery/jewellery-07.jpg
+  - src: /assets/img/jewellery/jewellery-08.jpg
+  - src: /assets/img/jewellery/jewellery-09.jpg
+  - src: /assets/img/jewellery/jewellery-10.jpg
+  - src: /assets/img/jewellery/jewellery-11.jpg
+---
+<article class="series">
+  <header class="series-head wrap">
+    <p class="kicker">Private gallery</p>
+    <h1 class="display">Jewellery</h1>
+    <div class="series-text">
+      <p>Jewellery photographed on its own, on location rather than in a studio.</p>
+      <p>Light first: the stone, the metal, the reflection.</p>
+    </div>
+  </header>
+  <div class="wrap wide">
+    {% include gallery.html photos=page.photos title="Jewellery, Jeremy Spierer" %}
+  </div>
+  <section class="wrap" style="padding-block:clamp(40px,6vw,80px)">
+    <p class="series-links"><a class="more" href="{{ '/contact/' | relative_url }}?subject=Commission">Talk about your pieces</a></p>
+  </section>
+</article>
